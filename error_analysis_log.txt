@@ -1,0 +1,121 @@
+Query: What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.
+
+
+Ground Truth
+Doc: 3M_2018_10K
+Text: Table of Contents 
+3M Company and Subsidiaries
+Consolidated Statement of Cash Flow s
+Years ended December 31
+ 
+(Millions)
+ 
+2018
+ 
+2017
+ 
+2016
+ 
+Cash Flows from Operating Activities
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Net income including noncontrolling interest
+ 
+$
+5,363 
+$
+4,869 
+$
+5,058 
+Adjustments to reconcile net income including noncontrolling interest to net cash
+provided by operating activities
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Depreciation and amortization
+ 
+ 
+1,488 
+ 
+1,544 
+ 
+1,474 
+Company pension and postretirement contrib
+
+
+Hybrid Model Top-3 Retrieved Chunks
+
+Rank 1 (Score: 0.0164)
+Doc: BESTBUY_2024Q2_10Q (Page: 19)
+Text: management. We modify our approach to managing these variables as changes in our operating environment arise. For example, capital expenditures and share 
+repurchases are a component of our cash flow and capital management strategy, which, to a large extent, we can adjust in response to economic and other 
+changes in our business environment. We have a disciplined approach to capital allocation, which focuses on investing in key priorities that support our strategy.
+ 
+Cash and cash equivalents w
+
+
+
+Rank 2 (Score: 0.0164)
+Doc: AMERICANWATERWORKS_2020_10K (Page: 85)
+Text: 76 
+Cash, cash equivalents and restricted funds at beginning of period
+91 
+159 
+83 
+Cash, cash equivalents and restricted funds at end of period
+$
+576 
+$
+91 
+$
+159 
+Cash paid during the year for:
+ 
+ 
+ 
+Interest, net of capitalized amount
+$
+382 
+$
+383 
+$
+332 
+Income taxes, net of refunds of $2, $4 and $0 in 2020, 2019 and 2018, respectively
+$
+7 
+$
+12 
+$
+38 
+Non-cash investing activity:
+ 
+ 
+ 
+Capital expenditures acquired on account but unpaid as of year end
+$
+221 
+$
+235 
+$
+181 
+The accompanying n
+
+
+
+Rank 3 (Score: 0.0161)
+Doc: 3M_2022_10K (Page: 26)
+Text: R&D, measured as a percent of sales, decreased in 2022 when compared to the same period last year. 3M continues to invest in a range of R&D activities from application
+development, product and manufacturing support, product development and technology development aimed at disruptive innovations.
+Gain on Business Divestitures:
+In the third quarter of 2022, 3M recorded a pre-tax gain of $2.7 billion ($2.7 billion after tax) related to the split-off and combination of its Food Safety business with N
+
+
